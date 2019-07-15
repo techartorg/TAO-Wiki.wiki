@@ -1,4 +1,5 @@
-`#!python3
+```
+#!python3
 import winreg
 def latest_installed_program(software_name, search_64_first=True, first_call = True):
 	"""Try to find the latest installed version of a specified program on the system
@@ -83,3 +84,4 @@ returns
 Autodesk Maya {'version': '18.0.0.5870', 'publisher': 'Autodesk', 'path': 'D:\\Program Files\\Autodesk\\Maya2018\\', 'name': 'Autodesk Maya 2018'}
 Photoshop {'version': '20.0.1', 'publisher': 'Adobe Systems Incorporated', 'path': 'C:\\Program Files\\Adobe\\Adobe Photoshop CC 2019', 'name': 'Adobe Photoshop CC 2019'}
 """
+```
