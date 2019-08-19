@@ -1,3 +1,7 @@
 [Home](https://github.com/techartorg/TAO-Wiki/wiki)
 
+[Max](https://github.com/techartorg/TAO-Wiki/wiki/Max)
+
+[Maya](https://github.com/techartorg/TAO-Wiki/wiki/Maya)
+
 [Py3](https://github.com/techartorg/TAO-Wiki/wiki/Python3-Snippets)
