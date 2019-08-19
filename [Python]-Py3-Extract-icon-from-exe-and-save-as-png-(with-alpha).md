@@ -1,5 +1,7 @@
-`
+```
+!#python3
 def extract_icon_from_exe(icon_in_path, icon_name, icon_out_path, out_width = 56, out_height = 56):
+
     """Given an icon path (exe file) extract it and output at the desired width/height as a png image.
     
     Args:
@@ -44,4 +46,4 @@ def extract_icon_from_exe(icon_in_path, icon_name, icon_out_path, out_width = 56
     icon.save(full_outpath)
     #return the final path to the image
     return full_outpath
-`
+```
