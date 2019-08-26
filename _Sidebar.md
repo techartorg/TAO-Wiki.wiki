@@ -5,3 +5,5 @@
 + [Maya](https://github.com/techartorg/TAO-Wiki/wiki/Maya)
 
 + [Py3](https://github.com/techartorg/TAO-Wiki/wiki/Python3-Snippets)
+
++ [Houdini](https://github.com/techartorg/TAO-Wiki/wiki/Houdini)
