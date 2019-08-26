@@ -1,4 +1,4 @@
-_Back to _[[Houdini]]
+_Back to [[Houdini]]_
 
 The naming convention of .hda and .shelf are based on the SideFX versioning architecture as described here.
 http://www.sidefx.com/docs/houdini/assets/namespaces.html  
@@ -35,4 +35,4 @@ https://github.com/LaidlawFX/LaidlawFX
 https://github.com/sideeffects/GameDevelopmentToolset
 or within 
 
-_Back to_ [[Houdini]]
+_Back to [[Houdini]]_
