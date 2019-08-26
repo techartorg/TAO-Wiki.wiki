@@ -1,1 +1,1 @@
-![SideFX Logo](https://www.sidefx.com/media/uploads/company/press/logos/sidefx_black.svg)
+![TAO](http://discourse.techart.online/uploads/default/original/2X/8/8f5558c2e2ab14e3a268e99cba44c57e407ac916.jpg)
