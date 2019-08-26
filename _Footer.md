@@ -1,0 +1,1 @@
+![SideFX Logo](https://www.sidefx.com/media/uploads/company/press/logos/sidefx_black.svg)
