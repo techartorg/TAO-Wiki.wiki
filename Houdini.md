@@ -7,4 +7,4 @@ Don't get set into one form, adapt it and build your own, and let it grow, be li
 
 Houdini Pipeline Docs
 * Setting up a Studio Environment
-* Naming HDAs with out SQL
+* [https://github.com/techartorg/TAO-Wiki/wiki/Houdini-:-HDA-Naming-Conventions](HDA Naming Conventions) without a SQL database.
