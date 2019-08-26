@@ -6,5 +6,5 @@ Don't get set into one form, adapt it and build your own, and let it grow, be li
 -Bruce Lee
 
 Houdini Pipeline Docs
-* Setting up a Studio Environment
+* [[Houdini Setting up a studio environment]]
 * [[Houdini HDA Naming Conventions]] without a SQL database.
