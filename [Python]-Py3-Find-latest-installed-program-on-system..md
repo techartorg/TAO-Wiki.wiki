@@ -1,4 +1,4 @@
-```
+```python
 #!python3
 import winreg
 def latest_installed_program(software_name, search_64_first=True, first_call = True):
