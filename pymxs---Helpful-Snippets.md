@@ -37,3 +37,21 @@ Does a check to see if you have multi material on your model, if it does, iterat
     rt.delete(dupe)
     return materials
 ```
+
+# EZ Multi Import
+Very small multi file importer script. Drives me nuts having to import multiple fbx's etc.
+```from PySide2 import QtWidgets
+import pymxs
+rt = pymxs.runtime
+
+def main():
+    dialog = QtWidgets.QFileDialog()
+
+    files = dialog.getOpenFileNames(None, "Multi Importer", "", "FBX (*.fbx);; OBJ (*.obj);; All Files (*.*)")
+    for f in files[0]:
+        rt.importFile(f, rt.name("noPrompt"))
+
+
+if __name__ == "__main__":
+    main()
+```
