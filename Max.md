@@ -1,1 +1,1 @@
-Page for Max Snippets. Delete this when adding the first one.
+[Pymxs helpful snippets](https://github.com/techartorg/TAO-Wiki/wiki/pymxs---Helpful-Snippets)
