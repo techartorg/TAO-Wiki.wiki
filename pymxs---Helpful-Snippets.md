@@ -3,17 +3,17 @@ Getting Named Selection Sets is a fairly straightforward procedure for Object Se
 **Getting SelSets From object modes (verts/edges/poly/etc)**
 This is the "same" just change whatever mode you're looking for
 * Get Selection Set names from Faces Sets:
-`
+```
 import pymxs
 rt = pymxs.runtime
 thing = rt.getCurrentSelection()[0]
 print(thing.Faces.selSetNames)
 #("TestSet", "TestSet2") # example output
-`
+```
 Obviously then you can select a set by doing something like:
-`
+```
 thing.selectedFaces = thing.Faces["TestSet2"]
-`
+```
 
 # Get All Materials
 Does a check to see if you have multi material on your model, if it does, iterates and tries to do a face select to check if the material is actually on the model and returns a list of material ID's and what faces have it. 
