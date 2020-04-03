@@ -1,6 +1,6 @@
 Welcome to the TAO-Wiki...wiki!
 
-How to contribute:
+### How to contribute:
 
 If your code program/language does not already exist in the side bar ->
 Please do the following, if it does exist already skip to the next section:
