@@ -11,7 +11,7 @@ Please do the following, if it does exist already skip to the next section:
 Then you're ready to follow the next section for creating your snippet page.
 1. Create a new page and call it `[Language/Program] {Descriptive name of snippet}`
 2. Add your snippet and save.
-3. Navitage to the main `Language/Program` page for your snippet
+3. Navigate to the main `Language/Program` page for your snippet
 4. Edit the page and add a new link in the page to your new snippet page.
 
 This will keep the sidebar clean and clear.
