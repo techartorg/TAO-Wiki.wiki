@@ -1,1 +1,1 @@
-Unreal Engine Related Pages
+* [How to make an actor that can Tick In Editor.](https://github.com/techartorg/TAO-Wiki/wiki/%5BUnreal%5D-How-to-make-an-actor-that-can-Tick-In-Editor.)
