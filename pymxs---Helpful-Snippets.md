@@ -57,7 +57,9 @@ if __name__ == "__main__":
 ```
 
 # Get all Children + define specific type of child to get
+
 Provide a node as a parent to search down from and optionally give a node type in Max to search for such as Lights, Geometry, FFD's etc. Get back a list of the children 
+```
 def get_all_children(parent, node_type=None):
     """Handy function to get all the children of a given node
 
@@ -79,9 +81,12 @@ def get_all_children(parent, node_type=None):
 
     return ([x for x in child_list if rt.superClassOf(x) == node_type]
             if node_type else child_list)
+```
 
 # Is Ancestor
+
 Check back up the tree from a node to see if a given named node is an ancestor
+```
 def is_ancestor(node, name):
     """Given the node, is there an ancestor named "name"
 
@@ -103,3 +108,4 @@ def is_ancestor(node, name):
         if curr_ancestor.name == name:
             return True
     return False
+```
