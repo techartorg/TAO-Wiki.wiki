@@ -55,3 +55,51 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+# Get all Children + define specific type of child to get
+Provide a node as a parent to search down from and optionally give a node type in Max to search for such as Lights, Geometry, FFD's etc. Get back a list of the children 
+def get_all_children(parent, node_type=None):
+    """Handy function to get all the children of a given node
+
+    Args:
+        parent (3dsmax Node1): node to get all children of
+        node_type (None, runtime.class): give class to check for
+                                         e.g. rt.FFDBox/rt.GeometryClass etc.
+
+    Returns:
+        list: list of all children of the parent node
+    """
+    def list_children(node):
+        children = []
+        for c in node.Children:
+            children.append(c)
+            children = children + list_children(c)
+        return children
+    child_list = list_children(parent)
+
+    return ([x for x in child_list if rt.superClassOf(x) == node_type]
+            if node_type else child_list)
+
+# Is Ancestor
+Check back up the tree from a node to see if a given named node is an ancestor
+def is_ancestor(node, name):
+    """Given the node, is there an ancestor named "name"
+
+    Args:
+        node (max Node): node to check for an ancestor on
+        name (string): name of the ancestor to check for
+
+    Returns:
+        bool: True if the node is an ancestor
+    """
+    found = False
+    top = False
+    curr_ancestor = node.parent
+    if curr_ancestor.name == name:
+        return True
+
+    while curr_ancestor.parent is not None:
+        curr_ancestor = curr_ancestor.parent
+        if curr_ancestor.name == name:
+            return True
+    return False
