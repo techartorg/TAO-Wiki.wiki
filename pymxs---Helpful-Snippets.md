@@ -3,7 +3,7 @@ Getting Named Selection Sets is a fairly straightforward procedure for Object Se
 **Getting SelSets From object modes (verts/edges/poly/etc)**
 This is the "same" just change whatever mode you're looking for
 * Get Selection Set names from Faces Sets:
-```
+```python
 import pymxs
 rt = pymxs.runtime
 thing = rt.getCurrentSelection()[0]
@@ -11,13 +11,14 @@ print(thing.Faces.selSetNames)
 #("TestSet", "TestSet2") # example output
 ```
 Obviously then you can select a set by doing something like:
-```
+```python
 thing.selectedFaces = thing.Faces["TestSet2"]
 ```
 
 # Get All Materials
 Does a check to see if you have multi material on your model, if it does, iterates and tries to do a face select to check if the material is actually on the model and returns a list of material ID's and what faces have it. 
-```def get_all_mats(model):
+```python
+def get_all_mats(model):
     materials = []
     dupe = rt.copy(model)
     rt.resetXForm(dupe)
@@ -40,7 +41,8 @@ Does a check to see if you have multi material on your model, if it does, iterat
 
 # EZ Multi Import
 Very small multi file importer script. Drives me nuts having to import multiple fbx's etc.
-```from PySide2 import QtWidgets
+```python
+from PySide2 import QtWidgets
 import pymxs
 rt = pymxs.runtime
 
@@ -59,7 +61,7 @@ if __name__ == "__main__":
 # Get all Children + define specific type of child to get
 
 Provide a node as a parent to search down from and optionally give a node type in Max to search for such as Lights, Geometry, FFD's etc. Get back a list of the children 
-```
+```python
 def get_all_children(parent, node_type=None):
     """Handy function to get all the children of a given node
 
@@ -86,7 +88,7 @@ def get_all_children(parent, node_type=None):
 # Is Ancestor
 
 Check back up the tree from a node to see if a given named node is an ancestor
-```
+```python
 def is_ancestor(node, name):
     """Given the node, is there an ancestor named "name"
 
