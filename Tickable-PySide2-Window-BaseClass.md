@@ -1,10 +1,10 @@
 Using the below baseclass, You can have a tickable window for PySide2 UI
 To subscribe to the tick, it should be something like
-```
+```python
 self.sig_tick.connect(self.my_func)
 ```
 # BASE CLASS
-```
+```python
 import unreal
 from PySide2 import QtWidgets
 from PySide2.QtCore import Signal
