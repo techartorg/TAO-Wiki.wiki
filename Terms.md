@@ -1,4 +1,4 @@
-There are many definitions available at the [VES Glossary](https://www.vpglossary.com/ves-glossary/). If you can't find the term you are looking for there, check our pages below. 
+There are many definitions for technical artist-related terms available at the [VES Glossary](https://www.vpglossary.com/ves-glossary/). If you can't find the term you are looking for there, check our pages below. 
 
 # List of Technical Art Terms
 
