@@ -51,6 +51,8 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## M
 ***
+[Material X](https://github.com/techartorg/TAO-Wiki/wiki/Material-X)
+
 [Microservice](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Microservice)
 
 ## N
@@ -71,6 +73,8 @@ If you can't find the term you are looking for there, check our pages below.
 ## Q
 ***
 [Quantized Mesh](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Quantized-Mesh)
+
+[Quantized Quaternion](https://github.com/techartorg/TAO-Wiki/wiki/Quantized-Quaternion)
 
 ## R
 ***
@@ -104,6 +108,8 @@ If you can't find the term you are looking for there, check our pages below.
 ## V
 ***
 [VATs (Vertex Animation Textures)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-VATs-(Vertex-Animation-Textures))
+
+[Vertex Stream](https://github.com/techartorg/TAO-Wiki/wiki/Vertex-Stream)
 
 [Virtual Textures](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Virtual-Texture)
 
