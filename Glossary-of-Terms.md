@@ -8,11 +8,11 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## B
 ***
-[Barycentric Coordinates](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Barycentric-Coordinates)
+[Barycentric Coordinates](https://github.com/techartorg/TAO-Wiki/wiki/Barycentric-Coordinates)
 
 ## C
 ***
-[Cascade Pose Regression](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Cascade-Pose-Regression)
+[Cascade Pose Regression](https://github.com/techartorg/TAO-Wiki/wiki/Cascade-Pose-Regression)
 
 [Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Compute-Shaders)
 
