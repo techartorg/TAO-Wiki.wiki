@@ -16,11 +16,11 @@ If you can't find the term you are looking for there, check our pages below.
 
 [Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/Compute-Shaders)
 
-[Convolve](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Convolve) 
+[Convolve](https://github.com/techartorg/TAO-Wiki/wiki/Convolve) 
 
 ## D
 ***
-[Distance Field](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Distance-Field) 
+[Distance Field](https://github.com/techartorg/TAO-Wiki/wiki/Distance-Field) 
 
 ## E
 ***
