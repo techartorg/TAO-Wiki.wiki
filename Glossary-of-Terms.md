@@ -14,7 +14,7 @@ If you can't find the term you are looking for there, check our pages below.
 ***
 [Cascade Pose Regression](https://github.com/techartorg/TAO-Wiki/wiki/Cascade-Pose-Regression)
 
-[Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Compute-Shaders)
+[Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/Compute-Shaders)
 
 [Convolve](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Convolve) 
 
