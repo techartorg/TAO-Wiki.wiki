@@ -12,6 +12,8 @@
 
 [Event Listener](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Event-Listener)
 
+[Geometry Shaders](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Geometry-Shaders)
+
 [Laplace Operator](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Laplace-Operator)
 
 [Microservice](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Microservice)
