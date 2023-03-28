@@ -1,5 +1,5 @@
 Definition(s):
 
-Ways to Use:
+Applications/Ways to Use:
 
 Examples:
