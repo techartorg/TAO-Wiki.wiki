@@ -18,6 +18,8 @@
 
 [Optical Flow](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Optical-Flow)
 
+[Paired Blend Node](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Paired-Blend-Node)
+
 [Parse](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Parse)
 
 [Plates (Facial Capture Animation)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Plates-(Facial-Capture-Animation))
