@@ -2,6 +2,9 @@ There are many definitions for technical artist-related terms available at the [
 
 # List of Technical Art Terms
 
+## A
+***
+
 ## B
 ***
 [Barycentric Coordinates](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Barycentric-Coordinates)
