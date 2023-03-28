@@ -116,6 +116,8 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## S
 ***
+[Serialization](https://github.com/techartorg/TAO-Wiki/wiki/Serialization)
+
 [Shadow Cache](https://github.com/techartorg/TAO-Wiki/wiki/Shadow-Cache)
 
 [Smoke Testing](https://github.com/techartorg/TAO-Wiki/wiki/Smoke-Testing)
