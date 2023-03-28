@@ -3,6 +3,10 @@ If you can't find the term you are looking for there, check our pages below.
 
 # List of Technical Art Terms
 
+[A](https://github.com/techartorg/TAO-Wiki/wiki/Glossary-of-Terms#a)
+[Z](https://github.com/techartorg/TAO-Wiki/wiki/Glossary-of-Terms#z)
+
+
 ## A
 ***
 
