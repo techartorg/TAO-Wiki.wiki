@@ -131,7 +131,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## U
 ***
-[Unit Testing](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Unit-Testing)
+[Unit Testing](https://github.com/techartorg/TAO-Wiki/wiki/Unit-Testing)
 
 ## V
 ***
