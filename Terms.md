@@ -1,33 +1,75 @@
+There are many definitions available at the [VES Glossary](https://www.vpglossary.com/ves-glossary/). If you can't find the term you are looking for there, check our pages below. 
+
 # List of Technical Art Terms
 
+## B
+***
 [Barycentric Coordinates](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Barycentric-Coordinates)
 
+## C
+***
 [Cascade Pose Regression](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Cascade-Pose-Regression)
 
 [Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Compute-Shaders)
 
 [Convolve](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Convolve) 
 
+## D
+***
 [Distance Field](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Distance-Field) 
 
+## E
+***
 [Event Listener](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Event-Listener)
 
+## F
+***
+
+## G
+***
 [Geometry Shaders](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Geometry-Shaders)
 
+## H
+***
+
+## I
+***
+
+## J
+***
+
+## K
+***
+
+## L
+***
 [Laplace Operator](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Laplace-Operator)
 
+## M
+***
 [Microservice](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Microservice)
 
+## N
+***
+
+## O
+***
 [Optical Flow](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Optical-Flow)
 
+## P
+***
 [Paired Blend Node](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Paired-Blend-Node)
 
 [Parse](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Parse)
 
 [Plates (Facial Capture Animation)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Plates-(Facial-Capture-Animation))
 
+## Q
+***
 [Quantized Mesh](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Quantized-Mesh)
 
+## R
+***
 [Radial Sorting](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Radial-Sorting)
 
 [Raymarching](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Raymarching)
@@ -36,6 +78,8 @@
 
 [ROMs (Range of Motion)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-ROMs-(Range-of-Motion))
 
+## S
+***
 [Shadow Cache](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Shadow-Cache)
 
 [Smoke Testing](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Smoke-Testing)
@@ -46,8 +90,27 @@
 
 [Surface Shader](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Surface-Shader)
 
+## T
+***
+
+## U
+***
 [Unit Testing](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Unit-Testing)
 
+## V
+***
 [VATs (Vertex Animation Textures)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-VATs-(Vertex-Animation-Textures))
 
 [Virtual Textures](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Virtual-Texture)
+
+## W
+***
+
+## X
+***
+
+## Y
+***
+
+## Z
+***
