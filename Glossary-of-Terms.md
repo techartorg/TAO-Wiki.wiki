@@ -24,7 +24,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## E
 ***
-[Event Listener](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Event-Listener)
+[Event Listener](https://github.com/techartorg/TAO-Wiki/wiki/Event-Listener)
 
 ## F
 ***
