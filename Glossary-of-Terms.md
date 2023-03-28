@@ -59,7 +59,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## G
 ***
-[Geometry Shaders](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Geometry-Shaders)
+[Geometry Shaders](https://github.com/techartorg/TAO-Wiki/wiki/Geometry-Shaders)
 
 ## H
 ***
@@ -75,56 +75,56 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## L
 ***
-[Laplace Operator](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Laplace-Operator)
+[Laplace Operator](https://github.com/techartorg/TAO-Wiki/wiki/Laplace-Operator)
 
 ## M
 ***
 [Material X](https://github.com/techartorg/TAO-Wiki/wiki/Material-X)
 
-[Microservice](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Microservice)
+[Microservice](https://github.com/techartorg/TAO-Wiki/wiki/Microservice)
 
 ## N
 ***
 
 ## O
 ***
-[Optical Flow](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Optical-Flow)
+[Optical Flow](https://github.com/techartorg/TAO-Wiki/wiki/Optical-Flow)
 
 ## P
 ***
-[Paired Blend Node](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Paired-Blend-Node)
+[Paired Blend Node](https://github.com/techartorg/TAO-Wiki/wiki/Paired-Blend-Node)
 
-[Parse](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Parse)
+[Parse](https://github.com/techartorg/TAO-Wiki/wiki/Parse)
 
-[Plates (Facial Capture Animation)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Plates-(Facial-Capture-Animation))
+[Plates (Facial Capture Animation)](https://github.com/techartorg/TAO-Wiki/wiki/Plates-(Facial-Capture-Animation))
 
 ## Q
 ***
-[Quantized Mesh](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Quantized-Mesh)
+[Quantized Mesh](https://github.com/techartorg/TAO-Wiki/wiki/Quantized-Mesh)
 
 [Quantized Quaternion](https://github.com/techartorg/TAO-Wiki/wiki/Quantized-Quaternion)
 
 ## R
 ***
-[Radial Sorting](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Radial-Sorting)
+[Radial Sorting](https://github.com/techartorg/TAO-Wiki/wiki/Radial-Sorting)
 
-[Raymarching](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Raymarching)
+[Raymarching](https://github.com/techartorg/TAO-Wiki/wiki/Raymarching)
 
 [Relaxed Cone Mapping](https://github.com/techartorg/TAO-Wiki/wiki/Relaxed-Cone-Mapping)
 
-[ROMs (Range of Motion)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-ROMs-(Range-of-Motion))
+[ROMs (Range of Motion)](https://github.com/techartorg/TAO-Wiki/wiki/ROMs-(Range-of-Motion))
 
 ## S
 ***
-[Shadow Cache](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Shadow-Cache)
+[Shadow Cache](https://github.com/techartorg/TAO-Wiki/wiki/Shadow-Cache)
 
-[Smoke Testing](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Smoke-Testing)
+[Smoke Testing](https://github.com/techartorg/TAO-Wiki/wiki/Smoke-Testing)
 
-[Spatializing](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Spatializing)
+[Spatializing](https://github.com/techartorg/TAO-Wiki/wiki/Spatializing)
 
-[Spherical Harmonics](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Spherical-Harmonics)
+[Spherical Harmonics](https://github.com/techartorg/TAO-Wiki/wiki/Spherical-Harmonics)
 
-[Surface Shader](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Surface-Shader)
+[Surface Shader](https://github.com/techartorg/TAO-Wiki/wiki/Surface-Shader)
 
 ## T
 ***
@@ -135,11 +135,11 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## V
 ***
-[VATs (Vertex Animation Textures)](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-VATs-(Vertex-Animation-Textures))
+[VATs (Vertex Animation Textures)](https://github.com/techartorg/TAO-Wiki/wiki/VATs-(Vertex-Animation-Textures))
 
 [Vertex Stream](https://github.com/techartorg/TAO-Wiki/wiki/Vertex-Stream)
 
-[Virtual Textures](https://github.com/techartorg/TAO-Wiki/wiki/%5BTerm%5D-Virtual-Texture)
+[Virtual Textures](https://github.com/techartorg/TAO-Wiki/wiki/Virtual-Texture)
 
 ## W
 ***
