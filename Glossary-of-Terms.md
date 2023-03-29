@@ -1,6 +1,8 @@
 There are many definitions for technical artist-related terms available at the [VES Glossary](https://www.vpglossary.com/ves-glossary/). 
 If you can't find the term you are looking for there, check our pages below. 
 
+This page is under construction. Please contribute to it if you know the definition to these terms, or see anything that needs correcting.
+
 # List of Technical Art Terms
 
 [A](https://github.com/techartorg/TAO-Wiki/wiki/Glossary-of-Terms#a)
