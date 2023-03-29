@@ -39,6 +39,8 @@ If you can't find the term you are looking for there, check our pages below.
 ***
 [Barycentric Coordinates](https://github.com/techartorg/TAO-Wiki/wiki/Barycentric-Coordinates)
 
+[Blob Detection](https://github.com/techartorg/TAO-Wiki/wiki/Blob-Detection)
+
 ## C
 ***
 [Callback](https://github.com/techartorg/TAO-Wiki/wiki/Callback)
@@ -48,6 +50,8 @@ If you can't find the term you are looking for there, check our pages below.
 [Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/Compute-Shaders)
 
 [Convolve](https://github.com/techartorg/TAO-Wiki/wiki/Convolve) 
+
+[CPU or GPU Bound](https://github.com/techartorg/TAO-Wiki/wiki/CPU--or-GPU-Bound)
 
 ## D
 ***
@@ -59,6 +63,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## F
 ***
+[Foveation](https://github.com/techartorg/TAO-Wiki/wiki/Foveation)
 
 ## G
 ***
@@ -66,6 +71,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## H
 ***
+[Hysteresis](https://github.com/techartorg/TAO-Wiki/wiki/Hysteresis)
 
 ## I
 ***
@@ -100,6 +106,8 @@ If you can't find the term you are looking for there, check our pages below.
 [Package Server](https://github.com/techartorg/TAO-Wiki/wiki/Package-Server)
 
 [Parse](https://github.com/techartorg/TAO-Wiki/wiki/Parse)
+
+[Prim](https://github.com/techartorg/TAO-Wiki/wiki/Prim)
 
 [Plates (Facial Capture Animation)](https://github.com/techartorg/TAO-Wiki/wiki/Plates-(Facial-Capture-Animation))
 
@@ -141,6 +149,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## T
 ***
+[Texture Array](https://github.com/techartorg/TAO-Wiki/wiki/Texture-Array)
 
 ## U
 ***
