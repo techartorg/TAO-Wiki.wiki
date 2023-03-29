@@ -33,7 +33,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## A
 ***
-[API](https://github.com/techartorg/TAO-Wiki/wiki/API-(Application-Programming-Interface)
+[API](https://github.com/techartorg/TAO-Wiki/wiki/API-(Application-Programming-Interface))
 
 ## B
 ***
