@@ -1,5 +1,9 @@
 This is when Bary loses his way home after a drink and can't seem to find his way back.
 
+
+## Overview
+A coordinate system based on weights between a set of points in space.
+
 ## Typical use
 Barycentric Coordinates, as typically used in the industry, is a 2 components coordinate system that defines a position within a triangle. They are often returned as results of intersection operation on mesh or triangles, or for interpolation purposes.
 
