@@ -33,6 +33,7 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## A
 ***
+[API}(https://github.com/techartorg/TAO-Wiki/wiki/API-(Application-Programming-Interface)
 
 ## B
 ***
@@ -40,6 +41,8 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## C
 ***
+[Callback](https://github.com/techartorg/TAO-Wiki/wiki/Callback)
+
 [Cascade Pose Regression](https://github.com/techartorg/TAO-Wiki/wiki/Cascade-Pose-Regression)
 
 [Compute Shaders](https://github.com/techartorg/TAO-Wiki/wiki/Compute-Shaders)
@@ -83,6 +86,8 @@ If you can't find the term you are looking for there, check our pages below.
 
 [Microservice](https://github.com/techartorg/TAO-Wiki/wiki/Microservice)
 
+[Migration Path](https://github.com/techartorg/TAO-Wiki/wiki/Migration-Path)
+
 ## N
 ***
 
@@ -92,17 +97,21 @@ If you can't find the term you are looking for there, check our pages below.
 
 ## P
 ***
-[Paired Blend Node](https://github.com/techartorg/TAO-Wiki/wiki/Paired-Blend-Node)
+[Package Server](https://github.com/techartorg/TAO-Wiki/wiki/Package-Server)
 
 [Parse](https://github.com/techartorg/TAO-Wiki/wiki/Parse)
 
 [Plates (Facial Capture Animation)](https://github.com/techartorg/TAO-Wiki/wiki/Plates-(Facial-Capture-Animation))
+
+[Proc Hours](https://github.com/techartorg/TAO-Wiki/wiki/Proc-Hours)
 
 ## Q
 ***
 [Quantized Mesh](https://github.com/techartorg/TAO-Wiki/wiki/Quantized-Mesh)
 
 [Quantized Quaternion](https://github.com/techartorg/TAO-Wiki/wiki/Quantized-Quaternion)
+
+[Qt](https://github.com/techartorg/TAO-Wiki/wiki/Qt)
 
 ## R
 ***
@@ -122,6 +131,8 @@ If you can't find the term you are looking for there, check our pages below.
 
 [Smoke Testing](https://github.com/techartorg/TAO-Wiki/wiki/Smoke-Testing)
 
+[Sparse Volume](https://github.com/techartorg/TAO-Wiki/wiki/Sparse-Volume)
+
 [Spatializing](https://github.com/techartorg/TAO-Wiki/wiki/Spatializing)
 
 [Spherical Harmonics](https://github.com/techartorg/TAO-Wiki/wiki/Spherical-Harmonics)
@@ -135,11 +146,15 @@ If you can't find the term you are looking for there, check our pages below.
 ***
 [Unit Testing](https://github.com/techartorg/TAO-Wiki/wiki/Unit-Testing)
 
+[uRPC](https://github.com/techartorg/TAO-Wiki/wiki/uRPC)
+
 ## V
 ***
 [VATs (Vertex Animation Textures)](https://github.com/techartorg/TAO-Wiki/wiki/VATs-(Vertex-Animation-Textures))
 
 [Vertex Stream](https://github.com/techartorg/TAO-Wiki/wiki/Vertex-Stream)
+
+[Virtual Function](https://github.com/techartorg/TAO-Wiki/wiki/Virtual-Function)
 
 [Virtual Textures](https://github.com/techartorg/TAO-Wiki/wiki/Virtual-Texture)
 
