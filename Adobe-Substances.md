@@ -2,7 +2,7 @@
 ## Update default_configuration.sbscfg projectfiles
 A lot of the time we will need to add our own project files into designer - this can be run at the startup of designer to inject our own .sbsprj file path into the default so users don't have to. 
 
-`
+```
 from xml.etree import ElementTree as ET
 
 
@@ -45,4 +45,4 @@ def update_project_files(xml_path:str, expected_path:str):
 
     # Save changes
     tree.write(xml_path, encoding="UTF-8", xml_declaration=True)
-`
+```
