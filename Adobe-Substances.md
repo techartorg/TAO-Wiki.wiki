@@ -18,7 +18,7 @@ def update_project_files(xml_path:str, expected_path:str):
             projects = ET.SubElement(root, "projects")
         projectfiles = ET.SubElement(projects, "projectfiles")
         size_elem = ET.SubElement(projectfiles, "size")
-        size_elem.text = "1"
+        size_elem.text = "0"
     else:
         size_elem = projectfiles.find("size")
         if size_elem is None or not size_elem.text.isdigit():
