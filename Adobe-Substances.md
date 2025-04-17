@@ -46,3 +46,81 @@ def update_project_files(xml_path:str, expected_path:str):
     # Save changes
     tree.write(xml_path, encoding="UTF-8", xml_declaration=True)
 ```
+
+
+## Find "Dead" Nodes
+While there is a "Clean up" function in the GUI of designer there doesn't seem to be a api function call for it. 
+This allows you to find things that should be either:
+- Input with no connected output
+- Output with no connected input
+- Node with either no input or no output
+  - Because of this one, there are cases where it might not be a dead node but will be flagged as one due to the use of the node
+```
+import sd
+from sd.api.sdproperty import SDPropertyCategory
+def __is_source_node__(node):
+    input_props = node.getProperties(SDPropertyCategory.Input)
+    for prop in input_props:
+        if node.getPropertyConnections(prop):
+            return False
+    return True
+
+
+def __has_real_connections__(node) -> tuple[bool, bool]:
+    # Check that the connection is actually connected to another node and not just a phantom
+    input = False
+    output = False
+    input_props = node.getProperties(SDPropertyCategory.Input)
+    for prop in input_props:
+        for conn in node.getPropertyConnections(prop):
+            if conn.getOutputPropertyNode():
+                input = True
+                break
+    output_props = node.getProperties(SDPropertyCategory.Output)
+    for prop in output_props:
+        for conn in node.getPropertyConnections(prop):
+            if conn.getInputPropertyNode():
+                output = True
+
+    return input, output
+
+
+def __get_forward_reachable_nodes__(graph):
+    # Start from all source-like nodes (no inputs)
+    connected = set()
+    print(f"Node Count: {len(graph.getNodes())}")
+    for node in graph.getNodes():
+        input_props = node.getProperties(SDPropertyCategory.Input)
+
+        has_inputs = False
+        has_outputs = False
+
+        if node.getDefinition().getId() == "sbs::compositing::output":
+            # we only need to check inputs since this is an output node
+            for prop in input_props:
+                conns = node.getPropertyConnections(prop)
+                if conns.getSize() > 0:
+                    has_inputs = True
+                    break
+            if has_inputs:
+                connected.add(node)
+        else:
+            has_inputs, has_outputs = __has_real_connections__(node)
+            if (has_outputs and has_inputs) or (has_outputs and __is_source_node__(node)):
+                connected.add(node)
+
+    return connected
+
+
+def find_unconnected_nodes():
+    graph = app.getUIMgr().getCurrentGraph()
+    print(f"Looking at Graph: {graph.getIdentifier()}")
+    all_nodes = list(graph.getNodes())
+    live_nodes = [x for x in __get_forward_reachable_nodes__(graph)]
+    live_ids = [x.getIdentifier() for x in live_nodes]
+
+    dead_nodes = [
+        (x, x.getIdentifier(), x.getDefinition().getLabel()) for x in all_nodes if x.getIdentifier() not in live_ids
+    ]
+    return list(dead_nodes)
+```
