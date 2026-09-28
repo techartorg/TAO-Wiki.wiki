@@ -5,19 +5,21 @@ It should be noted that you use cursor_anim.start() to start it and cursor_anim.
 Do not use the run function to start it as it will just loop forever (and that is called by the cursor_anim.start()
 
 Setup is like
-
-cursor_anim = CursorAnimation()
+```cursor_anim = CursorAnimation()
 cursor_anim.wip_msg = "Doing a thing that takes a while..."
 cursor_anim.success_msg = "Successfully did the long thing!"
 cursor_anim.fail_msg = "Failed to do the thing!"
 cursor_anim.start()
-# do long code
+#do long code
 
 # after code is done or if code has failed
 # if True is passed in stop that means you've done it successfully 
 # and the success_msg will be printed, else if False, the fail_msg
 cursor_anim.stop(True)
-import threading
+```
+
+Actual Class
+```import threading
 import time
 
 class CursorAnimation(threading.Thread):
@@ -58,3 +60,4 @@ class CursorAnimation(threading.Thread):
             print("{}".format(self.success_msg.ljust(self.max_len, " ")), end="\r")
         else:
             print("{}".format(self.fail_msg.ljust(self.max_len, " ")), end="\r")
+```
